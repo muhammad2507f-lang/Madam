@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+        <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+    </head>
+    <style>
+        body{
+            background: linear-gradient(rgba(0,0,0, 0.5),rgba(0,0,0, 0.5)), url(../Images/Mishru_\ Shop\ Collections-Heeramandi\,\ Corallium\,\ Floral\ Syntax\ Online.png) no-repeat center center fixed;
+            background-size: cover;
+        }
+        .feedback-container{
+            background: rgba(240,2 green, 255, 0.4);
+            box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+            color: white;
+        }
+        .form-control, .form-select{
+            border: 1px solid #ccc;
+            padding: 12px 15px;
+            transition: all 0.3s ease-in-out;
+            box-shadow: inset 0px 2px 5px rgba(0,0,0,0.5);
+        }
+        .form-control:focus,
+        .form-select:focus{
+            border-color: #0d6efd;
+            box-shadow: 0 0 8px rgba(13,110,s253, 0.4);
+        }
+
+        body{
+            background: linear-gradient(to top, #d38312 #0d6efd);
+            height: 100vh;
+        }
+        .rating{
+            display: inline-block;
+        }
+        .rating input{
+            display: none;
+        }
+        .rating label{
+            float: right;
+            cursor: pointer;
+            color: #FFF;
+        }
+        .rating label:before{
+            content: '\2605';
+            font-size: 30px;
+        }
+        .rating input:checked~label{
+            color: rgba(156,26,67);
+        }
+
+        .icon-wrapper{
+    display:flex;
+    justify-content:flex-end;
+}
+.fa-home{
+    color: #fff;
+    font-size: 30px;
+}
+    </style>
+
+    <body>
+       <section class="contact">
+<div class="container py-4">
+
+    <div class="d-flex justify-content-end mb-3">
+        <a href="index.html"><i class="fa fa-home"></i></a>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-lg-10 feedback-container">
+
+            <h2 class="text-center fw-bold">We Value Your Feedback</h2>
+            <p class="text-center mb-4">Please let us know your thoughts</p>
+
+            
+            <form id="feedbackForm">
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label>Your Name</label>
+                        <input type="text" name="name" class="form-control" placeholder="Enter your name">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Your Email</label>
+                        <input type="email" name="Email" class="form-control" placeholder="Enter your email">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Rate your Experience</label>
+                        <select class="form-select" id="experience">
+                            <option selected disabled>Choose...</option>
+                            <option>Excellent</option>
+                            <option>Very Good</option>
+                            <option>Good</option>
+                            <option>Average</option>
+                            <option>Poor</option>
+                        </select>
+                    </div>
+
+                    <!-- RIGHT -->
+                    <div class="col-md-6 mb-3">
+                        <label>Your Feedback</label>
+                        <textarea id="comments" class="form-control" rows="4"
+                                  placeholder="Write Your Feedback Here..."></textarea>
+                    </div>
+
+                    <div class="col-md-12 text-center mb-3">
+                        <div class="rating">
+                            <input type="radio" name="rating" id="star5" value="5"><label for="star5">★</label>
+                            <input type="radio" name="rating" id="star4" value="4"><label for="star4">★</label>
+                            <input type="radio" name="rating" id="star3" value="3"><label for="star3">★</label>
+                            <input type="radio" name="rating" id="star2" value="2"><label for="star2">★</label>
+                            <input type="radio" name="rating" id="star1" value="1"><label for="star1">★</label>
+                        </div>
+                        <div class="score mt-2"></div>
+                    </div>
+
+                    <div class="col-md-12 d-grid">
+                        <button type="button"
+                                onclick="saveFeedback()"
+                                class="btn btn-lg rounded-pill text-white"
+                                style="background: rgb(156,26,67) ">
+                          <a href="localstorge.html" style="text-decoration: none; color: #FFF;"> Submit Feedback</a>
+                        </button>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+</section>
+
+
+<script>
+const score = document.querySelector('.score');
+document.querySelectorAll('.rating input').forEach(r=>{
+    r.addEventListener('change',()=>{
+        score.textContent = r.value + " star rating";
+    });
+});
+</script>
+
+<script>
+function saveFeedback(){
+    let name = document.querySelector('input[name="name"]').value.trim();
+    let email = document.querySelector('input[name="Email"]').value.trim();
+    let experience = document.getElementById("experience").value;
+    let comments = document.getElementById("comments").value.trim();
+    let rating = document.querySelector('input[name="rating"]:checked');
+
+    if(!name || !email || !comments || experience==="Choose..." || !rating){
+        alert("Please fill all fields");
+        return;
+    }
+
+    localStorage.setItem("fb_name", name);
+    localStorage.setItem("fb_email", email);
+    localStorage.setItem("fb_experience", experience);
+    localStorage.setItem("fb_rating", rating.value);
+    localStorage.setItem("fb_comments", comments);
+
+    alert("✅ Feedback saved successfully");
+    document.getElementById("feedbackForm").reset();
+    score.textContent = "";
+}
+</script>
+
+</body>
+</html>
+🔍 Check karne ka tareeqa

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+     font-family: "PT Serif", serif;
+}
+
+
+.contact{
+    position:relative;
+    min-height:100vh;
+    padding:80px 40px;
+    display:flex;
+    justify-content:center;
+    align-items: left;
+    overflow:hidden;
+}
+
+
+.bg-video{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+}
+
+
+.content{
+    width:100%;
+    max-width:1200px;
+    text-align: center;
+    color:#fff;
+}
+
+.content h2{
+    font-size:40px;
+    color:rgb(156,26,67);
+}
+
+.content p{
+    margin-top:10px;
+    font-size:20px;
+    font-weight:600;
+    color: #393838;
+}
+
+
+.container{
+    display:flex;
+    gap:40px;
+    margin-top:50px;
+}
+
+
+.contactinfo{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.box{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+.icon{
+    width:55px;
+    height:55px;
+    background:rgb(156,26,67);
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+}
+
+.text h3{
+    font-size:40px;
+    color:rgb(156,26,67);
+    text-align: start;
+}
+
+.text p{
+    font-size:20px;
+    color:#393838;
+}
+
+
+.contactform{
+    flex:1;
+    background:rgba(255,255,255,0.9);
+    padding:40px;
+    border-radius:10px;
+    color:#333;
+}
+
+.contactform{
+    padding: 20px;
+}
+
+.inputbox input,
+.inputbox textarea{
+    font-size: 16px;
+}
+
+.inputbox textarea{
+    height: 60px;
+}
+
+
+.contactform h2{
+    margin-bottom:20px;
+    color:rgb(156,26,67);
+}
+
+
+.inputbox{
+    position:relative;
+    margin-bottom:25px;
+}
+
+.inputbox input,
+.inputbox textarea{
+    width:100%;
+    padding:10px 0;
+    font-size:18px;
+    border:none;
+    border-bottom:2px solid #333;
+    outline:none;
+    background:transparent;
+}
+
+.inputbox textarea{
+    resize:none;
+    height:100px;
+}
+
+.inputbox span{
+    position:absolute;
+    left:0;
+    top:10px;
+    font-size:16px;
+    color:#474747;
+    transition:0.3s;
+}
+
+.inputbox input:focus ~ span,
+.inputbox input:valid ~ span,
+.inputbox textarea:focus ~ span,
+.inputbox textarea:valid ~ span{
+    top:-15px;
+    font-size:14px;
+    color:rgb(156,26,67);
+}
+
+
+.inputbox input[type="submit"]{
+    background:rgb(156,26,67);
+    color:white;
+    border:none;
+    padding:12px 30px;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:16px;
+}
+
+
+@media (max-width:768px){
+    .container{
+        flex-direction:column;
+    }
+
+    .content h2{
+        font-size:38px;
+    }
+}
+
+.icon-wrapper{
+    display:flex;
+    justify-content:flex-end;
+}
+.fa-home{
+    color: rgb(156,26,67);
+    font-size: 50px;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<section class="contact">
+    <div class="d-flex justify-content-end">
+    <a href="index.html"><i class="fa fa-home"></i></a>
+    <p style="font-size: 11px;">Go to Back</p>
+</div>
+
+
+   
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="../Images/contact video woman.mp4" type="video/mp4">
+    </video>
+
+   
+    <div class="content">
+        <h2>Get in Touch</h2>
+        <p>
+            Discover elegant and stylish dresses designed to make you feel confident and beautiful.
+        </p>
+
+        <div class="container">
+
+            
+            <div class="contactinfo">
+
+                <div class="box">
+                    <div class="icon"><i class="fa fa-map-marker"></i></div>
+                    <div class="text">
+                        <h3>Address</h3>
+                        <p>4671 Sugar Camp Road,<br>Owatonna, Minnesota</p>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="icon"><i class="fa fa-phone"></i></div>
+                    <div class="text">
+                        <h3>Phone</h3>
+                        <p>0304-2351208</p>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="icon"><i class="fa fa-envelope-o"></i></div>
+                    <div class="text">
+                        <h3>Email</h3>
+                        <p>bilal@aptechgdn.net</p>
+                    </div>
+                </div>
+
+            </div>
+
+        
+            <div class="contactform">
+                <form>
+                    <h2>Send Message</h2>
+
+                    <div class="inputbox">
+                        <input type="text" required>
+                        <span>Full Name</span>
+                    </div>
+
+                    <div class="inputbox">
+                        <input type="email" required>
+                        <span>Email</span>
+                    </div>
+
+                    <div class="inputbox">
+                        <textarea required></textarea>
+                        <span>Your Message</span>
+                    </div>
+
+                    <div class="inputbox">
+                        <input type="submit" value="Send">
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>

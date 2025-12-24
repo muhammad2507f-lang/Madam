@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Title</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<style>
+
+@media (max-width: 375px) {
+    .navTop { display: block; }
+    nav.navbar { display: block; }
+    .moizparagraph { margin-left: 100px; }
+}
+
+.navbar{
+    top:0;
+    width:100%;
+    height:90px;
+    padding:10px 0;
+    background:#fff;
+    border-bottom:1px solid #ddd;
+    z-index:100;
+}
+
+.navbar .container-fluid{
+    align-items:center;
+}
+
+.logoimage{
+    height:90px;
+    width:auto;
+    object-fit:contain;
+}
+
+.navbar-nav{
+    align-items:center;
+}
+
+.navbar .nav-link{
+    color:#000 !important;
+    font-size:14px;
+    font-weight:500;
+    white-space:nowrap;
+}
+
+.navbar .nav-link:hover{
+    color:rgb(156,26,67) !important;
+}
+
+
+.dropdown-menu{
+    border-radius:0;
+}
+
+.dropcolor:hover{
+    background:rgb(156,26,67);
+    color:#fff;
+}
+
+.navbar-toggler{
+    border:none;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+@media (max-width: 991px){
+    .logoimage{ height:60px; }
+
+    .navbar-collapse{
+        background:#f8f9fa;
+        padding:15px;
+        margin:-15px;
+    }
+}
+
+.btn-login{
+    background:rgb(156,26,67);
+    color:#fff !important;
+    font-size:14px;
+    padding:6px 18px;
+    border-radius:20px;
+    white-space:nowrap;
+}
+
+.btn-login:hover{
+    background:#7c0f2e;
+}
+
+
+.col-lg-3,
+.col-md-4,
+.col-sm-6{
+    padding-bottom:20px;
+}
+
+.bilalCard{
+    height:100%;
+    border-radius:10px;
+    overflow:hidden;
+    background:#fff;
+    transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bilalCard:hover{
+    background-color: rgb(156, 26, 67);
+    color: #fff;
+}
+@media (min-width: 992px){
+    .bilalCard:hover{
+        transform: translateY(-6px);
+        box-shadow:0 12px 25px rgba(0,0,0,0.18);
+        cursor:pointer;
+    }
+}
+
+
+.product-img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+}
+
+@media (max-width:576px){
+    .product-img{ height:240px; }
+}
+
+
+.heartdiv{
+    position:absolute;
+    top:10px;
+    right:10px;
+    width:45px;
+    height:45px;
+    background:rgba(255,255,255,0.85);
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+    z-index:10;
+}
+
+.heartdiv:hover{
+    color: #fff;
+}
+
+.mb-0{
+    font-size:17px;
+}
+
+
+.footerButton{
+    background:rgb(156,26,67);
+    color:#fff;
+    width:100px;
+    height:40px;
+    border-radius:10px;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.footerButton:hover{
+    color:#fff;
+}
+
+</style>
+<body>
+
+    <div class="navTop">
+        <p class="mt-3 moizparagraph">Explore what's new this season with our latest styles<a href="" class="text-dark ms-1"><b>right
+                    here.</b></a></p>
+    </div>
+    <!-- topsection end -->
+
+    <!-- NavbarSection -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+      <img src="../Images/mainlogo22 - Copy (2).png" class="logoimage" alt="">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#collapsibleNavId">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="collapsibleNavId">
+
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+      <li class="nav-item"><a class="nav-link" href="./sale.html">SALE</a></li>
+        <li class="nav-item"><a class="nav-link" href="./newin.html">NEW IN</a></li>
+        <li class="nav-item"><a class="nav-link" href="./unstitch.html">UNSTITCH</a></li>
+        <li class="nav-item"><a class="nav-link" href="./Fragrance.html">FRAGRANCE</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            ACCESSORICES
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item dropcolor" href="./jewellery.html">Jewellery</a></li>
+             <li><a class="dropdown-item dropcolor" href="./Frequently.html">Frequently</a></li>
+            <li><a class="dropdown-item dropcolor" href="./AboutUs.html">About Us</a></li>
+            <li><a class="dropdown-item dropcolor" href="./FeedBack.html">FeedBack</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="./Gallery.html">GALLERY</a></li>
+      </ul>
+
+      <!-- LOGIN BUTTON -->
+      <a href="./register.html" class="btn btn-login ms-lg-3">Register</a>
+
+    </div>
+  </div>
+</nav>
+
+    <div class="container">
+        <div class="row mt-3 width-100">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 1.png"  class="product-img"  style="position: relative; ">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Royal Diamond Set</h4>
+                        <h5 class="m2 mb-0">Modern Luxury Collection</h5>
+                        <p class="m2 mb-0">PKR 6,500</p>
+    
+    
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 2.png" class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Classic Pearl Earrings</h4>
+                    <h5 class="m2 mb-0">Elegant Women's Choice</h5>
+                    <p class="m2 mb-0">PKR 2,300</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard P-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 3.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Elegant Necklace</h4>
+                        <h5 class="m2 mb-0">Jewellery Set</h5>
+                        <p class="m2 mb-0">PKR 5,000</p>
+    
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 4.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Luxury Stone Necklace</h4>
+                    <h5 class="m2 mb-0">Premium Set Collection</h5>
+                    <p class="m2 mb-0">PKR 7,200</p>
+
+
+                    </div>
+                </div>
+            </div>
+       
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 5.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Elegant Stone Earrings</h4>
+                        <h5 class="m2 mb-0">Women's Trend</h5>
+                        <p class="m2 mb-0">PKR 1,950</p>
+    
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 6.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Royal Crystal Set</h4>
+                        <h5 class="m2 mb-0">Exclusive Collection</h5>
+                        <p class="m2 mb-0">PKR 4,750</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 7.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Golden Shine Pendant</h4>
+                    <h5 class="m2 mb-0">Premium Gold Series</h5>
+                    <p class="m2 mb-0">PKR 3,800</p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 8.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Majestic Pearl Necklace</h4>
+                        <h5 class="m2 mb-0">Luxury Line</h5>
+                        <p class="m2 mb-0">PKR 5,450</p>
+
+                    </div>
+                </div>
+            </div>
+       
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 9.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Shimmer Gold Pendant</h4>
+                    <h5 class="m2 mb-0">Classic Gold Line</h5>
+                    <p class="m2 mb-0">PKR 3,250</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/Kundan Necklace Set.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Royal Pearl Necklace</h4>
+                    <h5 class="m2 mb-0">Elegant Collection</h5>
+                    <p class="m2 mb-0">PKR 4,700</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 11.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Sparkle Drop Earrings</h4>
+                    <h5 class="m2 mb-0">Trendy Fashion</h5>
+                    <p class="m2 mb-0">PKR 1,550</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 12.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Crystal Shine Set</h4>
+                        <h5 class="m2 mb-0">Bridal Collection</h5>
+                        <p class="m2 mb-0">PKR 3,950</p>
+                    </div>
+                </div>
+            </div>
+      
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 13.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Sparkling Diamond Set</h4>
+                    <h5 class="m2 mb-0">Royal Wear</h5>
+                    <p class="m2 mb-0">PKR 5,300</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 14.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Moonlight Earrings</h4>
+                        <h5 class="m2 mb-0">Fashion Essentials</h5>
+                        <p class="m2 mb-0">PKR 1,650</p>
+    
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 15.png"  class="product-img">
+                   <div class="text-start">
+                        <h4 class="m1 mb-0">Pearl Glow Necklace</h4>
+                        <h5 class="m2 mb-0">Elegant Style</h5>
+                        <p class="m2 mb-0">PKR 4,950</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/img 16.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Golden Aura Pendant</h4>
+                    <h5 class="m2 mb-0">Signature Gold</h5>
+                    <p class="m2 mb-0">PKR 3,600</p>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <div class="container">
+        <div class="row">
+            <div class="banner">
+                <h3 class="h1 text-center">RING SECTION</h3>
+                <P class="p1">Women’s rings captivate with their blend of beauty, elegance, and meaningful design. Each
+                    piece—whether sparkling with gemstones or crafted in sleek, polished metal—adds a touch of
+                    confidence and charm to any look. From delicate everyday bands to eye-catching statement rings, they
+                    highlight a woman’s personality and style with effortless grace. Stunning and timeless, women’s
+                    rings are more than accessories—they’re expressions of identity, love, and unforgettable moments.
+                </P>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row width-100">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 1.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Crystal Queen Set</h4>
+                    <h5 class="m2 mb-0">Luxury Edition</h5>
+                    <p class="m2 mb-0">PKR 4,480</p>
+                   </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 2.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Floral Charm Earrings</h4>
+                        <h5 class="m2 mb-0">Daily Wear Collection</h5>
+                        <p class="m2 mb-0">PKR 1,320</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 3.png"  class="product-img">
+                    <h4 class="m1 mb-0">Royal Grace Necklace</h4>
+                    <h5 class="m2 mb-0">Elite Series</h5>
+                    <p class="m2 mb-0">PKR 5,890</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 4.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Golden Leaf Pendant</h4>
+                    <h5 class="m2 mb-0">Fine Gold Edition</h5>
+                    <p class="m2 mb-0">PKR 3,990</p>
+                    </div>
+                </div>
+            </div>
+       
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 5.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Bright Shine Set</h4>
+                    <h5 class="m2 mb-0">Classic Beauty</h5>
+                    <p class="m2 mb-0">PKR 3,780</p>
+                   </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 6.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Silver Drop Earrings</h4>
+                    <h5 class="m2 mb-0">Trendy Choice</h5>
+                    <p class="m2 mb-0">PKR 1,420</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 7.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Elegant Pearl Chain</h4>
+                    <h5 class="m2 mb-0">Royal Design</h5>
+                    <p class="m2 mb-0">PKR 5,250</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 8.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Royal Gold Pendant</h4>
+                    <h5 class="m2 mb-0">Signature Style</h5>
+                    <p class="m2 mb-0">PKR 3,450</p>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 9.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Diamond Glow Set</h4>
+                    <h5 class="m2 mb-0">Premium Collection</h5>
+                    <p class="m2 mb-0">PKR 4,990</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 10.png"  class="product-img">
+                  <div class="text-start">
+                    <h4 class="m1 mb-0">Crystal Drop Earrings</h4>
+                    <h5 class="m2 mb-0">Modern Style</h5>
+                    <p class="m2 mb-0">PKR 1,780</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 11.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Pearl Elegance Necklace</h4>
+                    <h5 class="m2 mb-0">Luxury Style</h5>
+                    <p class="m2 mb-0">PKR 5,650</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 12.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Golden Star Pendant</h4>
+                    <h5 class="m2 mb-0">Exclusive Gold</h5>
+                    <p class="m2 mb-0">PKR 3,780</p>
+
+                    </div>
+                </div>
+            </div>
+       
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 13.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Royal Spark Set</h4>
+                    <h5 class="m2 mb-0">Elegant Series</h5>
+                    <p class="m2 mb-0">PKR 4,350</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 14.png"  class="product-img">
+                  <div class="text-start">
+                    <h4 class="m1 mb-0">Shiny Stud Earrings</h4>
+                    <h5 class="m2 mb-0">Trendy Designs</h5>
+                    <p class="m2 mb-0">PKR 1,250</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 15.png"  class="product-img">
+                   <div class="text-start">
+                    <h4 class="m1 mb-0">Pearl Charm Necklace</h4>
+                    <h5 class="m2 mb-0">Grace Collection</h5>
+                    <p class="m2 mb-0">PKR 5,120</p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="card bilalCard p-1" style="width: 100%">
+                    <div class="heartdiv">
+                        <i class="fa fa-heart-o" onclick="funcation(this)" aria-hidden="true"></i>
+                    </div>
+                    <img src="../Images/ring img 16.png"  class="product-img">
+                    <div class="text-start">
+                        <h4 class="m1 mb-0">Golden Luxe Pendant</h4>
+                        <h5 class="m2 mb-0">Premium Edition</h5>
+                        <p class="m2 mb-0">PKR 3,990</p>
+    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <section id="footer" style="background-color: #EDE9E3;">
+        <div class="container">
+            <div class="row p-5">
+                <div class="col-lg-4">
+                    <p><b>Help</b></p>
+                    <div class="footerA">
+                        <a href="#">Frequently Asked Questions</a><br>
+                        <a href="#">Terms & Conditions</a><br>
+                        <a href="#">Privacy Policy</a><br>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <p><b>More From Khaadi</b></p>
+                    <div class="footerA">
+                        <a href="#">About Us</a><br>
+                        <a href="#">Blog</a><br>
+                        <a href="#">Cloth Care</a><br>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <p><b>OUR SOCIAL</b></p>
+                    <div>
+                        <a href=""><img
+                                src="../Images/Download tiktok logo png, tikok icon transparent png, tikok app logo png.jfif"
+                                height="50px" alt=""></a>
+                        <a href=""> <img src="../Images/SANTOSH_RATHVA-removebg-preview.png" height="50px" alt=""></a>
+                        <a href=""><img
+                                src="../Images/Download_Facebook_logo_png__Facebook_logo_transparent_png__Facebook_icon_transparent_free_png-removebg-preview.png"
+                                height="40px" alt=""></a>
+                        <a href=""> <img src="../Images/Instagram_icon___Free_Vector-removebg-preview.png" height="40px"
+                                alt=""></a>
+                    </div>
+                    <div>
+                        <p><b> Get the latest news</b></p>
+
+                       <div>
+                            <button class="btn btn footerButton"><a href="contact.html" class="footerButton">Cntact Us</a></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+
+            <div class="row">
+                <div class="col-lg-4">
+                    <p>100% Safe Checkout</p>
+                    <div>
+                        <img src="../Images/Bandeira_Visa_E_Master_PNG_Transparent_With_Clear_Background_ID_101011___TopPNG-removebg-preview.png"
+                            height="30px" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+
+                </div>
+                <div class="col-lg-4">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+
+    <script src="../javascript/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Title</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<style>
+  
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "PT Serif", serif;
+}
+
+
+.navTop{
+    background:rgb(156, 26, 67);
+    padding:5px 10px;
+    text-align:center;
+}
+
+.moizparagraph{
+    font-size:12px;
+    margin:0;
+}
+
+.navbar{
+    width:100%;
+    background:#fff;
+    padding:10px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.navbar .container{
+    align-items:center;
+}
+
+.logoimage{
+    height:70px;
+    width:auto;
+    object-fit:contain;
+}
+
+.navbar-nav{
+    align-items:center;
+}
+
+.nav-link{
+    color:#000 !important;
+    font-size:14px;
+    font-weight:500;
+    white-space:nowrap;
+}
+
+.nav-link:hover{
+    color:rgb(156,26,67) !important;
+}
+
+.dropdown-menu{
+    border-radius:0;
+}
+
+.navbar-toggler{
+    border:none;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+
+.btn-login{
+    background:rgb(156,26,67);
+    color:#fff !important;
+    padding:7px 22px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.btn-login:hover{
+    background:#7c0f2e;
+}
+
+
+.about-hero{
+    text-align:center;
+    padding:60px 15px;
+}
+
+.tagline{
+    color:rgb(156,26,67);
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.about-hero h1{
+    font-size:42px;
+    font-weight:700;
+    line-height:1.3;
+}
+
+
+.Admin{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:auto;
+}
+
+
+.about-info{
+    display:flex;
+    gap:40px;
+    padding:60px 10%;
+    background:rgba(156,26,67,0.75);
+    color:#fff;
+}
+
+.about-info .left,
+.about-info .right{
+    width:50%;
+}
+
+.about-info h2{
+    font-size:32px;
+}
+
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    padding:50px 15px;
+    text-align:center;
+}
+
+.feature i{
+    font-size:30px;
+    color:rgb(156,26,67);
+    margin-bottom:10px;
+}
+
+
+.team-section{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    padding:60px 10%;
+}
+
+.team-img{
+    width:50%;
+    border-radius:15px;
+}
+
+.team-text h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.join-btn{
+    background:rgb(156,26,67);
+    color:#fff;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+
+.cards-section{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:60px 10%;
+    background:rgba(156,26,67,0.75);
+}
+
+.card{
+    background:#fff;
+    width:260px;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+
+.footerButton{
+    background:rgb(156,26,67);
+    color:#fff;
+    padding:8px 18px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+
+
+/* TABLET */
+@media (max-width:768px){
+
+    .about-hero h1{
+        font-size:30px;
+    }
+
+    .about-info,
+    .team-section,
+    .cards-section{
+        flex-direction:column;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    .about-info .left,
+    .about-info .right{
+        width:100%;
+    }
+
+    .team-img{
+        width:100%;
+    }
+
+    .features{
+        flex-wrap:wrap;
+        gap:25px;
+    }
+
+    .feature{
+        width:45%;
+    }
+
+    .about-hero .d-flex{
+        flex-wrap:wrap;
+        gap:20px !important;
+    }
+
+    .about-hero .d-flex > div{
+        width:45%;
+    }
+}
+
+
+@media (max-width:375px){
+
+    .logoimage{
+        height:55px;
+    }
+
+    .about-hero h1{
+        font-size:24px;
+    }
+
+    .about-hero .d-flex > div{
+        width:100%;
+    }
+
+    .Admin{
+        width:85px;
+        height:85px;
+    }
+
+    .feature{
+        width:100%;
+    }
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: #f8f9fa; 
+    padding: 15px;
+    margin: -29px;
+  }
+}
+
+.dropcolor:hover {
+  background-color: rgb(156, 26, 67);
+  color: #FFF;
+}
+
+.cards-section {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.counter {
+    display: block;
+    margin-top: 10px;
+    font-size: 32px;
+    font-weight: bold;
+    color: rgb(156, 26, 67);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        display: block;
+    }
+}
+
+
+</style>
+<body>
+
+    <div class="navTop" style="background-color: rgb(156, 26, 67);">
+        <p class="mt-3">Explore what's new this season with our latest styles<a href="" class="text-dark ms-1"><b>right
+                    here.</b></a></p>
+    </div>
+   
+   <nav class="navbar navbar-expand-lg navbar-light bg-white width-full">
+
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+      <img src="../Images/mainlogo22 - Copy (2).png" class="logoimage" alt="">
+    </a>
+
+    <button class="navbar-toggler" style="background-color: rgb(156, 26, 67); color: #FFF;" type="button" data-bs-toggle="collapse"
+      data-bs-target="#collapsibleNavId">
+      <span class="navbar-toggler-icon" style="color: #333;"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="collapsibleNavId">
+
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+       <li class="nav-item"><a class="nav-link" href="./sale.html">SALE</a></li>
+        <li class="nav-item"><a class="nav-link" href="./newin.html">NEW IN</a></li>
+        <li class="nav-item"><a class="nav-link" href="./unstitch.html">UNSTITCH</a></li>
+        <li class="nav-item"><a class="nav-link" href="./Fragrance.html">FRAGRANCE</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            ACCESSORICES
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item dropcolor" href="./jewellery.html">Jewellery</a></li>
+             <li><a class="dropdown-item dropcolor" href="./Frequently.html">Frequently</a></li>
+            <li><a class="dropdown-item dropcolor" href="./AboutUs.html">About Us</a></li>
+            <li><a class="dropdown-item dropcolor" href="./FeedBack.html">FeedBack</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="./Gallery.html">GALLERY</a></li>
+      </ul>
+
+      <a href="./register.html" class="btn btn-login ms-lg-3">Register</a>
+
+    </div>
+  </div>
+</nav>
+
+<section class="about-hero">
+    <p class="tagline">ABOUT US</p>
+    <h1>We’re making work<br> meaningful<br> for everyone, everywhere.</h1>
+
+    <div class="d-flex justify-content-center gap-5">
+        <div>
+            <img src="../Images/AdmitMuhammad.png" width="" class="Admin" alt="">
+            <p>Muhammad Bhojani</p>
+        </div>
+
+        <div>
+            <img src="../Images/Admin2.png" class="Admin" alt="">
+            <p>Bilal Arif</p>
+        </div>
+        <div>
+             <img src="../Images/Admin3.png" class="Admin" alt="">
+            <p>Moiz</p>
+        </div>
+         <div>
+             <img src="../Images/Admin4.png" class="Admin" alt="">
+            <p>Fairs</p>
+        </div>
+         <div>
+             <img src="../Images/Admin5.png" class="Admin" alt="">
+            <p>Murtaza</p>
+        </div>
+    </div>
+</section>
+
+<section class="about-info">
+    <div class="left">
+        <h2>Our people platform helps businesses take care of their hardworking teams.</h2>
+    </div>
+
+    <div class="right">
+        <p>
+            We believe great companies are built by great people. That’s why we focus on creating 
+            solutions that help businesses support and empower their teams. From onboarding to 
+            training, we make the entire employee experience easy and effective.
+        </p>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <i class="fa fa-check-circle"></i>
+        <p>Trusted by 10,000+ businesses</p>
+    </div>
+    <div class="feature">
+        <i class="fa fa-users"></i>
+        <p>Serving teams worldwide</p>
+    </div>
+    <div class="feature">
+        <i class="fa fa-lightbulb-o"></i>
+        <p>Innovation-driven</p>
+    </div>
+    <div class="feature">
+        <i class="fa fa-heart-o"></i>
+        <p>People-first culture</p>
+    </div>
+</section>
+
+<section class="team-section">
+    <img src="../Images/Screenshot madam Boutique.png" class="team-img" alt="Team Work">
+
+    <div class="team-text">
+        <h2>Our team is growing. Come join us on the journey.</h2>
+        <button class="join-btn">See Careers</button>
+    </div>
+</section>
+
+<section class="cards-section">
+    <div class="card">
+        <h3>Innovation</h3>
+        <p>We use technology to solve real business problems with smart solutions.</p>
+         <span class="counter" data-target="120">0</span>
+    </div>
+    <div class="card">
+        <h3>Focus</h3>
+        <p>Everything we build is made to empower people and help teams grow.</p>
+        <span class="counter" data-target="85">0</span>
+    </div>
+    <div class="card">
+        <h3>Culture</h3>
+        <p>We create environment where people feel valued and inspired.</p>
+        <span class="counter" data-target="150">0</span>
+    </div>
+</section>
+
+ <section id="footer" style="background-color: #EDE9E3;">
+        <div class="container">
+            <div class="row p-5 mt-5">
+                <div class="col-lg-4">
+                    <p><b>Help</b></p>
+                    <div class="footerA">
+                        <a href="#">Frequently Asked Questions</a><br>
+                        <a href="#">Terms & Conditions</a><br>
+                        <a href="#">Privacy Policy</a><br>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <p><b>More From Khaadi</b></p>
+                    <div class="footerA">
+                        <a href="#">About Us</a><br>
+                        <a href="#">Blog</a><br>
+                        <a href="#">Cloth Care</a><br>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <p><b>OUR SOCIAL</b></p>
+                    <div>
+                        <a href=""><img
+                                src="../Images/Download tiktok logo png, tikok icon transparent png, tikok app logo png.jfif"
+                                height="50px" alt=""></a>
+                        <a href=""> <img src="../Images/SANTOSH_RATHVA-removebg-preview.png" height="50px" alt=""></a>
+                        <a href=""><img
+                                src="../Images/Download_Facebook_logo_png__Facebook_logo_transparent_png__Facebook_icon_transparent_free_png-removebg-preview.png"
+                                height="40px" alt=""></a>
+                        <a href=""> <img src="../Images/Instagram_icon___Free_Vector-removebg-preview.png" height="40px"
+                                alt=""></a>
+                    </div>
+                    <div>
+                        <p><b> Get the latest news</b></p>
+
+                       <div>
+                            <button class="btn btn footerButton"><a href="contact.html" class="footerButton">Cntact Us</a></button>
+                        </div>                    </div>
+                </div>
+            </div>
+            <hr>
+
+            <div class="row">
+                <div class="col-lg-4">
+                    <p>100% Safe Checkout</p>
+                    <div>
+                        <img src="../Images/Bandeira_Visa_E_Master_PNG_Transparent_With_Clear_Background_ID_101011___TopPNG-removebg-preview.png"
+                            height="30px" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+
+                </div>
+                <div class="col-lg-4">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+const counters = document.querySelectorAll('.counter');
+
+counters.forEach(counter => {
+    const target = +counter.getAttribute('data-target');
+    let count = 0;
+
+    const updateCounter = () => {
+        const increment = target / 100;
+
+        if (count < target) {
+            count += increment;
+            counter.innerText = Math.ceil(count);
+            setTimeout(updateCounter, 20);
+        } else {
+            counter.innerText = target;
+        }
+    };
+
+    updateCounter();
+});
+</script>
+
+</body>
+</html>

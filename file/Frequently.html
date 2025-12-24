@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+              <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+    </head>
+
+<style>
+    *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "PT Serif", serif;
+    
+}
+
+
+.navTop {
+    background-color:  rgb(156, 26, 67);
+    color: #FFF;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+.wrapper{
+    max-width: 76%;
+    margin: auto;
+}
+.wrapper > p,
+.wrapper > h1{
+    margin: 1.5rem 0;
+    text-align: center;
+
+}
+.wrapper > h1{
+    letter-spacing: 3px;
+}
+.accordian{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font: 1.2rem;
+    width: 100%;
+    padding: 2rem 2.5rem;
+    border: none;
+    outline: none;
+    transition: 0.4s;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 25px;
+    
+
+}
+
+.accordian i{
+    font-size: 1.6rem;
+}
+.active,
+.accordian:hover{
+    background-color: #f1f7f5;
+}
+.panel {
+    padding: 0.2rem 2.5rem 2rem;
+    background-color: f1f7f5;
+    overflow: hidden;
+    background-color: #f1f7f5;
+    display: none;
+
+
+}
+.pannel p {
+    color: black;
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+.faq{
+    border: 1px solid rgba(0,0,0,0.2);
+}
+
+.formlogin {
+        background-color: rgb(156, 26, 67);
+        color: #FFF;
+        width: 100px;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        text-decoration: none;
+    }
+
+    .footerA a {
+    color: black;
+    text-decoration: none;
+}
+
+.footerA a:hover {
+    text-decoration: underline;
+}
+
+.inputEmail {
+    height: 33px;
+    border: none;
+    border-bottom: 1px solid #b9b4b4;
+    background: transparent;
+}
+
+.inputEmail:focus {
+    outline: none;
+}
+
+.footerButton {
+    background-color: rgb(156, 26, 67);
+    color: black;
+}
+
+.footerButton:hover {
+    background-color: rgb(156, 26, 67);
+    color: #FFF;
+}
+.footerButton {
+    background-color: rgb(156, 26, 67);
+    text-decoration: none;
+    color: #FFF;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+   }
+
+    .navbar {
+    padding: 18px 0;           
+}
+
+.logoimage {
+    height: 65px;             
+}
+
+.navbar-nav .nav-link {
+    padding: 8px 0;        
+}
+
+.btn-login {
+    padding: 8px 22px;
+    white-space: nowrap;
+}
+
+@media (max-width: 991px) {
+    .logoimage {
+        height: 60px;
+        
+    }
+
+    .btn-login {
+        margin-top: 10px;
+        color: #333;
+    }
+}
+
+.navbar .container {
+    align-items: center;
+}
+.btn-login {
+  background-color: #8b1c3c;   
+    color: #fff !important;
+    border: none;
+    padding: 8px 22px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.navbar {
+    top: 0;
+    width: 100%;
+    height: 90px;
+    z-index: 100;
+    padding: 20px 0;
+    background-color: #FFF;
+}
+
+.logoimage {
+    height: 100px;
+    width: auto;
+}
+
+.navbar-nav {
+    align-items: center;
+}
+
+.nav-link {
+    color: #333 !important;
+    white-space: nowrap;
+}
+
+.btn-login {
+    background: #a11c3a;
+    color: white;
+    padding: 8px 22px;
+    border-radius: 25px;
+    white-space: nowrap;
+}
+
+.btn-login:hover{
+    background: #a11c3a;
+    color: white;
+}
+
+.top-pick-img {
+  height: 430px; 
+  object-fit: cover;
+  border-radius: 5px; 
+}
+
+.navbar{
+    padding:10px 0;
+    border-bottom:1px solid #ddd;
+}
+
+
+.logoimage{
+    height:90px;   
+    width:auto;
+    object-fit:contain;
+}
+
+
+.navbar .nav-link{
+    color:#000 !important;
+    font-size:14px;
+    font-weight:500;
+}
+
+.navbar .nav-link:hover{
+    color:rgb(156,26,67) !important;
+}
+
+
+.dropdown-menu{
+    border-radius:0;
+}
+
+
+.btn-login{
+    background:rgb(156,26,67);
+    color:#fff;
+    font-size:14px;
+    padding:6px 18px;
+    border-radius:20px;
+}
+
+.btn-login:hover{
+    background:#7c0f2e;
+    color:#fff;
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: #f8f9fa; 
+    padding: 15px;
+    margin: -29px;
+  }
+}
+
+/* REMOVE BLACK TOGGLER */
+.navbar-toggler{
+    border:none;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+.dropcolor:hover {
+  background-color: rgb(156, 26, 67);
+  color: #FFF;
+}
+</style>
+    <body>
+          <div class="navTop">
+        <p class="mt-3">Explore what's new this season with our latest styles<a href="" class="text-dark ms-1"><b>right
+                    here.</b></a></p>
+    </div>
+    <!-- topsection end -->
+
+    <!-- NavbarSection -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+      <img src="../Images/mainlogo22 - Copy (2).png" class="logoimage" alt="">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#collapsibleNavId">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="collapsibleNavId">
+
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+        <li class="nav-item"><a class="nav-link" href="./sale.html">SALE</a></li>
+        <li class="nav-item"><a class="nav-link" href="./newin.html">NEW IN</a></li>
+        <li class="nav-item"><a class="nav-link" href="./unstitch.html">UNSTITCH</a></li>
+        <li class="nav-item"><a class="nav-link" href="./Fragrance.html">FRAGRANCE</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            ACCESSORICES
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item dropcolor" href="./jewellery.html">Jewellery</a></li>
+            <li><a class="dropdown-item dropcolor" href="./Frequently.html">Frequently</a></li>
+            <li><a class="dropdown-item dropcolor" href="./AboutUs.html">About Us</a></li>
+            <li><a class="dropdown-item dropcolor" href="./FeedBack.html">FeedBack</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="./Gallery.html">GALLERY</a></li>
+      </ul>
+
+      <!-- LOGIN BUTTON -->
+      <a href="./register.html" class="btn btn-login ms-lg-3">Register</a>
+
+    </div>
+  </div>
+</nav>
+
+      <div class="wrapper">
+        <p>the begining of a new assest class</p>
+        <h1>Frequently Asked Question</h1>
+             <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsesecond"
+                    aria-expanded="true"
+                    aria-controls="collapsesecond"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                What type of women's dresses does Madam Boutique offer?
+                </button>
+            </h2>
+            <div
+                id="collapsesecond"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Madam Boutiqu offers casual,formal,party wear,and traditional women,s dresses.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- second-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsetwo"
+                    aria-expanded="true"
+                    aria-controls="collapsetwo"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    Do you provide size options availlable,from small to extra-large.
+                </button>
+            </h2>
+            <div
+                id="collapsetwo"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Our dresses are made with high-quality fabric and stylish,modern designs.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- third-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsethird"
+                    aria-expanded="true"
+                    aria-controls="collapsethird"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    Do you provide size options availlable,from small to extra-large.
+                </button>
+            </h2>
+            <div
+                id="collapsethird"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Yes,we have all sizes availlable ,from small to extra-large.
+              </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- fourth-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsefourth"
+                    aria-expanded="true"
+                    aria-controls="collapsefourth"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    Can customers customize their dress design?
+                </button>
+            </h2>
+            <div
+                id="collapsefourth"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                Yes,customers can choose their own design,and stitching style.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- sixth-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsesixth"
+                    aria-expanded="true"
+                    aria-controls="collapsesixth"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    What is the most popular type of women's dresses in your boutique?
+                </button>
+            </h2>
+            <div
+                id="collapsesixth"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Our most popular items are party wear and embroidered dresses.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- seventh-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseseventh"
+                    aria-expanded="true"
+                    aria-controls="collapseseventh"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    Do you offer matching accessories with dresses?
+                </button>
+            </h2>
+            <div
+                id="collapseseventh"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Yes,we offer matching dupattas,scarves and jewellery.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- eighth-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseeighth"
+                    aria-expanded="true"
+                    aria-controls="collapseeighth"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    How do your ensure good quality in the dresses?
+                </button>
+            </h2>
+            <div
+                id="collapseeighth"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    We use top-qulaity fabric and check every dress carefully before selling.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- ninth-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseninth"
+                    aria-expanded="true"
+                    aria-controls="collapseninth"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    Do you have new ariival regulary?
+                </button>
+            </h2>
+            <div
+                id="collapseninth"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Yes , customers can exchange the dresses within 3 days if it is unused.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- tenth-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse10"
+                    aria-expanded="true"
+                    aria-controls="collapse10"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    Do you provide online pictures of your women,s dresses?
+                </button>
+            </h2>
+            <div
+                id="collapse10"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Yes , we share pictures on Whatsapp , instagram, and catalogue.
+                </div>
+            </div>
+        </div>
+        
+     </div>
+             <!-- 11-accordian-1 -->
+
+     <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse11"
+                    aria-expanded="true"
+                    aria-controls="collapse11"
+                    style="background-color: rgb(156, 26, 67); color: #fff;"
+                >
+                    Why should customers choose Madam Boutique for women,s dresses?
+                </button>
+            </h2>
+            <div
+                id="collapse11"
+                class="accordion-collapse collapse hide"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+            >
+                <div class="accordion-body" style="background-color: rgba(201, 46, 95, 0.886); color: #fff;">
+                    Customers choose us because we offer stylish design,perfect stitching , and friendly services
+                </div>
+            </div>
+        </div>
+        
+     </div>
+    </div>
+ </div>
+ <section id="footer" style="background-color: #EDE9E3;">
+        <div class="container">
+            <div class="row p-5">
+                <div class="col-lg-4">
+                    <p><b>Help</b></p>
+                    <div class="footerA">
+                        <a href="#">Frequently Asked Questions</a><br>
+                        <a href="#">Terms & Conditions</a><br>
+                        <a href="#">Privacy Policy</a><br>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <p><b>More From Khaadi</b></p>
+                    <div class="footerA">
+                        <a href="#">About Us</a><br>
+                        <a href="#">Blog</a><br>
+                        <a href="#">Cloth Care</a><br>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <p><b>OUR SOCIAL</b></p>
+                    <div>
+                        <a href=""><img src="../Images/tiktokIcon.png" height="50px" alt=""></a>
+                        <a href=""> <img src="../Images/SANTOSH_RATHVA-removebg-preview.png" height="50px" alt=""></a>
+                        <a href=""><img
+                                src="../Images/Download_Facebook_logo_png__Facebook_logo_transparent_png__Facebook_icon_transparent_free_png-removebg-preview.png"
+                                height="40px" alt=""></a>
+                        <a href=""> <img src="../Images/Instagram_icon___Free_Vector-removebg-preview.png" height="40px"
+                                alt=""></a>
+                    </div>
+                    <div>
+                        <p><b> Get the latest news</b></p>
+
+                      <div>
+                            <button class="btn btn footerButton"><a href="contact.html" class="footerButton">Cntact Us</a></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+
+            <div class="row">
+                <div class="col-lg-4">
+                    <p>100% Safe Checkout</p>
+                    <div>
+                        <img src="../Images/Bandeira_Visa_E_Master_PNG_Transparent_With_Clear_Background_ID_101011___TopPNG-removebg-preview.png"
+                            height="30px" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+
+                </div>
+                <div class="col-lg-4">
+
+                </div>
+            </div>
+        </div>
+    </section>
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
